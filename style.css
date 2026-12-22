@@ -851,6 +851,9 @@ footer a:hover { color: var(--accent); }
   font-size: 0.95rem;
   line-height: 1.55;
 }
+.project-story-row a {
+  color: #0077cc;
+}
 .project-story-row strong {
   color: #af322c;
   font-weight: 600;
